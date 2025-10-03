@@ -1,0 +1,99 @@
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+    
+      background: linear-gradient(#639f8d, white);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      width: 800px;
+      background-color: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .image-section {
+      width: 50%;
+      background-color: #4CAF91;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .image-placeholder {
+      width: 200px;
+      height: 200px;
+      background-color: #ccc;
+      border-radius: 15px;
+    }
+
+    .form-section {
+      width: 50%;
+      padding: 40px;
+    }
+
+    .form-section h2 {
+      margin-bottom: 10px;
+    }
+
+    .form-section p {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .form-section .forgot {
+      text-align: right;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: #4CAF91;
+      cursor: pointer;
+    }
+
+   #boton1{
+         width: 100%;
+      padding: 12px;
+      background-color: #4CAF91;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+   }
+
+    .form-section .register {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .form-section .register a {
+      color: #4CAF91;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
